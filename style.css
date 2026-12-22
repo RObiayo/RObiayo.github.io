@@ -77,3 +77,5 @@
   .capability:nth-child(odd){border-right:0}
   .writing-mark{display:none}
 }
+
+.mobile-expand{display:none}
